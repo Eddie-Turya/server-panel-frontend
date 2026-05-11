@@ -1,0 +1,23 @@
+# deps & build
+node_modules/
+dist/
+build/
+
+# env
+.env
+.env.local
+.env.*.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# logs / misc
+*.log
+*.tsbuildinfo
+.cache/
+coverage/
